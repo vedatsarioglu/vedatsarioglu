@@ -1,1 +1,1 @@
-![NavalArch Banner](./navalarch.svg)
+
